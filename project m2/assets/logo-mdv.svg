@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Deep Navy Blue Gradients (For M, V, Arc, and MDV Text) -->
+    <linearGradient id="mdvNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3C78" />
+      <stop offset="45%" stop-color="#04265A" />
+      <stop offset="100%" stop-color="#021638" />
+    </linearGradient>
+
+    <!-- Metallic Silver Gradients (For D and Ascending Chart Bars) -->
+    <linearGradient id="mdvSilverMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B3BCC5" />
+      <stop offset="30%" stop-color="#8E97A1" />
+      <stop offset="65%" stop-color="#5E6772" />
+      <stop offset="100%" stop-color="#3F464E" />
+    </linearGradient>
+
+    <linearGradient id="chartBarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9EA7B0" />
+      <stop offset="50%" stop-color="#6A737E" />
+      <stop offset="100%" stop-color="#4D555F" />
+    </linearGradient>
+
+    <!-- Subtle Drop Shadow for 3D Depth -->
+    <filter id="logoDepth" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="1" dy="3" stdDeviation="3" flood-color="#04265A" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <!-- ==================== TOP ARCHING SWEEP ==================== -->
+  <path d="M 125,100 C 175,55 275,22 460,35 C 380,26 250,32 155,90 C 145,96 135,102 125,100 Z" fill="url(#mdvNavy)" filter="url(#logoDepth)" />
+
+  <!-- ==================== 3 ASCENDING CHART BARS ON V ==================== -->
+  <g filter="url(#logoDepth)">
+    <!-- Shortest Bar (Left) -->
+    <polygon points="346,80 363,80 363,115 346,115" fill="url(#chartBarGrad)" />
+    <!-- Medium Bar (Center) -->
+    <polygon points="368,66 385,66 385,115 368,115" fill="url(#chartBarGrad)" />
+    <!-- Tallest Bar (Right) -->
+    <polygon points="390,52 407,52 407,115 390,115" fill="url(#chartBarGrad)" />
+  </g>
+
+  <!-- ==================== LETTER 'M' (Navy Blue) ==================== -->
+  <g filter="url(#logoDepth)">
+    <path d="M 85,185 L 85,92 L 122,92 L 152,142 L 182,92 L 218,92 L 218,185 L 186,185 L 186,128 L 158,175 L 146,175 L 118,128 L 118,185 Z" fill="url(#mdvNavy)" />
+  </g>
+
+  <!-- ==================== LETTER 'D' (Metallic Silver) ==================== -->
+  <g filter="url(#logoDepth)">
+    <path d="M 210,92 L 255,92 C 302,92 332,112 332,138.5 C 332,165 302,185 255,185 L 210,185 Z M 244,162 L 255,162 C 282,162 298,152 298,138.5 C 298,125 282,115 255,115 L 244,115 Z" fill="url(#mdvSilverMain)" />
+  </g>
+
+  <!-- ==================== LETTER 'V' (Navy Blue) ==================== -->
+  <g filter="url(#logoDepth)">
+    <path d="M 318,92 L 354,92 L 388,166 L 422,92 L 458,92 L 406,185 L 370,185 Z" fill="url(#mdvNavy)" />
+  </g>
+
+  <!-- ==================== — MDV — DIVIDER SECTION ==================== -->
+  <!-- Left Line -->
+  <line x1="90" y1="216" x2="175" y2="216" stroke="url(#mdvNavy)" stroke-width="2.5" stroke-linecap="round" />
+  <!-- Text: MDV -->
+  <text x="272" y="224" font-family="'Poppins', 'Inter', -apple-system, sans-serif" font-weight="800" font-size="28" fill="url(#mdvNavy)" letter-spacing="8" text-anchor="middle">MDV</text>
+  <!-- Right Line -->
+  <line x1="368" y1="216" x2="455" y2="216" stroke="url(#mdvNavy)" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- ==================== SUBTITLE: GROUP OF INDUSTRIES ==================== -->
+  <text x="272" y="246" font-family="'Poppins', 'Inter', -apple-system, sans-serif" font-weight="600" font-size="14.5" fill="#474F59" letter-spacing="6.8" text-anchor="middle">GROUP OF INDUSTRIES</text>
+</svg>

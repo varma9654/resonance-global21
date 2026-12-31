@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="favNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B3C78" />
+      <stop offset="50%" stop-color="#04265A" />
+      <stop offset="100%" stop-color="#021638" />
+    </linearGradient>
+    <linearGradient id="favSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B3BCC5" />
+      <stop offset="50%" stop-color="#737B85" />
+      <stop offset="100%" stop-color="#4A525B" />
+    </linearGradient>
+  </defs>
+
+  <!-- White/Light Rounded Square Container with subtle border -->
+  <rect width="100" height="100" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <!-- Overhead Arching Sweep -->
+  <path d="M 12,38 C 22,22 42,10 76,16 C 62,12 40,14 20,34 Z" fill="url(#favNavy)" />
+
+  <!-- Ascending Chart Bars on V -->
+  <rect x="58" y="29" width="4" height="12" fill="url(#favSilver)" />
+  <rect x="63.5" y="24" width="4" height="17" fill="url(#favSilver)" />
+  <rect x="69" y="19" width="4" height="22" fill="url(#favSilver)" />
+
+  <!-- Letter 'M' -->
+  <path d="M 10,65 L 10,40 L 18,40 L 25,54 L 32,40 L 40,40 L 40,65 L 33,65 L 33,50 L 27,62 L 23,62 L 17,50 L 17,65 Z" fill="url(#favNavy)" />
+
+  <!-- Letter 'D' -->
+  <path d="M 38,40 L 48,40 C 58,40 64,45 64,52.5 C 64,60 58,65 48,65 L 38,65 Z M 45,59 L 48,59 C 54,59 57.5,56.5 57.5,52.5 C 57.5,48.5 54,46 48,46 L 45,46 Z" fill="url(#favSilver)" />
+
+  <!-- Letter 'V' -->
+  <path d="M 61,40 L 69,40 L 76.5,60 L 84,40 L 92,40 L 80.5,65 L 72.5,65 Z" fill="url(#favNavy)" />
+
+  <!-- Bottom Divider & Text -->
+  <line x1="18" y1="76" x2="33" y2="76" stroke="url(#favNavy)" stroke-width="1.2" stroke-linecap="round" />
+  <text x="50" y="79" font-family="'Poppins', -apple-system, sans-serif" font-weight="800" font-size="8.5" fill="url(#favNavy)" letter-spacing="1.5" text-anchor="middle">MDV</text>
+  <line x1="67" y1="76" x2="82" y2="76" stroke="url(#favNavy)" stroke-width="1.2" stroke-linecap="round" />
+</svg>

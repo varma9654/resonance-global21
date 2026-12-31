@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO & Social Meta Tags -->
+  <title>MDV Group of Industries | Launching Soon — Corporate Vision</title>
+  <meta name="description"
+    content="MDV Group of Industries is preparing to launch a new digital experience reflecting innovation, excellence, and visionary leadership. Stay tuned as we unveil our future.">
+  <meta name="keywords"
+    content="MDV Group of Industries, Manthena Vision, Corporate Launch, Launching Soon, Global Innovation, Corporate Identity, Luxury Design">
+  <meta name="author" content="MDV Group of Industries">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MDV Group of Industries | Launching Soon">
+  <meta property="og:description"
+    content="Something extraordinary is coming soon. Stay tuned as we unveil the future of MDV Group of Industries and Manthena Vision.">
+  <meta property="og:image" content="assets/logo-mdv.svg">
+  <meta property="og:url" content="https://www.mdvgroup.com">
+  <meta property="og:site_name" content="MDV Group of Industries">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MDV Group of Industries | Launching Soon">
+  <meta name="twitter:description"
+    content="Something extraordinary is coming soon. Stay tuned as we unveil our future.">
+  <meta name="twitter:image" content="assets/logo-mdv.svg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <!-- Font Awesome Icons 6.4.0 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Main Stylesheet (with version cache-buster to prevent stale caching) -->
+  <link rel="stylesheet" href="css/style.css?v=20260716">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+</head>
+
+<body>
+
+  <!-- Scroll Progress Bar at Top -->
+  <div id="scroll-progress-bar" role="progressbar" aria-label="Page scroll progress" aria-valuenow="0" aria-valuemin="0"
+    aria-valuemax="100"></div>
+
+  <!-- --- Preloader / Page Reveal Stage --- -->
+  <div id="preloader" role="status" aria-label="Loading page contents">
+    <div class="preloader-content">
+      <div class="preloader-logo-wrap">
+        <!-- Inline Mini Emblem for instant rendering -->
+        <img src="assets/logo-mdv.svg?v=20260716" alt="MDV Group Logo" style="width: 100%; height: auto;">
+      </div>
+      <div class="preloader-progress-track">
+        <div class="preloader-progress-bar"></div>
+      </div>
+      <span class="preloader-text">Loading Visionary Assets...</span>
+    </div>
+  </div>
+
+  <!-- --- Background Canvas & Morphing Glow Blobs --- -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-glow-container" aria-hidden="true">
+    <div class="glow-blob blob-1"></div>
+    <div class="glow-blob blob-2"></div>
+    <div class="glow-blob blob-3"></div>
+  </div>
+
+  <!-- --- Main Application Layout Wrapper --- -->
+  <div class="app-wrapper">
+
+    <!-- --- Header Navigation --- -->
+    <header class="site-header">
+      <a href="#hero" class="header-logo-link" aria-label="MDV Group of Industries Home">
+        <!-- Prominent MDV Group of Industries Logo at Header Top -->
+        <img src="assets/logo-mdv.svg?v=20260716" alt="MDV Group of Industries Logo" class="header-logo-img">
+      </a>
+
+      <nav class="header-nav" aria-label="Main Navigation">
+        <a href="#about" class="nav-link">About MDV</a>
+        <a href="#featured" class="nav-link">Manthena Vision</a>
+        <a href="#notify" class="nav-link">Launch Notification</a>
+        <a href="#contact" class="nav-link">Contact & Socials</a>
+      </nav>
+
+      <div class="header-right-actions">
+        <a href="#notify" class="header-cta-btn">
+          <span>Notify Me</span>
+          <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+        </a>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle mobile navigation"
+          aria-expanded="false">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- --- Mobile Navigation Drawer --- -->
+    <div class="mobile-menu-drawer" id="mobile-menu-drawer" aria-hidden="true">
+      <div class="mobile-menu-inner">
+        <nav class="mobile-nav" aria-label="Mobile Navigation">
+          <a href="#about" class="mobile-nav-link">About MDV</a>
+          <a href="#featured" class="mobile-nav-link">Manthena Vision</a>
+          <a href="#notify" class="mobile-nav-link">Launch Notification</a>
+          <a href="#contact" class="mobile-nav-link">Contact & Socials</a>
+        </nav>
+        <div class="mobile-drawer-footer">
+          <a href="#notify" class="mobile-cta-btn">
+            <i class="fa-regular fa-bell" aria-hidden="true"></i>
+            <span>Get VIP Access</span>
+          </a>
+          <button type="button" class="cache-refresh-btn mobile-cache-btn"
+            style="width: 100%; justify-content: center; margin-top: 0.75rem;"
+            aria-label="Reload site cache to view latest changes">
+            <i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>
+            <span>Reload Latest Version</span>
+          </button>
+          <p class="mobile-motto">"DON'T JUST DREAM IT. PLAN IT. LIVE IT."</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- --- Main Content Container --- -->
+    <main>
+
+      <!-- 1. Hero Section -->
+      <section class="hero-section" id="hero" aria-label="Welcome and Launch Announcement">
+        <div class="hero-content reveal-on-scroll">
+
+          <!-- Animated "Launching Soon" Badge -->
+          <div class="badge-container">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span class="badge-text">Launching Soon</span>
+          </div>
+
+          <!-- Large Animated Heading -->
+          <h1 class="hero-heading">
+            <span class="gradient-text">Something Extraordinary</span> is Coming Soon
+          </h1>
+
+          <!-- Subheading -->
+          <p class="hero-subheading">
+            MDV Group of Industries is preparing to launch a business ecosystems that reflects innovation,
+            excellence, and visionary leadership. Stay tuned as we unveil our future.
+          </p>
+
+          <!-- Company Motto Prominent Display -->
+          <div class="motto-banner" aria-label="Company Motto">
+            <i class="fa-solid fa-quote-left" style="color: var(--accent-gold); font-size: 0.9rem;"
+              aria-hidden="true"></i>
+            <span class="motto-text">"DON'T JUST DREAM IT. PLAN IT. LIVE IT."</span>
+          </div>
+
+          <!-- Hero Action Buttons -->
+          <div class="hero-actions">
+            <a href="#notify" class="btn-primary">
+              <i class="fa-regular fa-bell" aria-hidden="true"></i>
+              <span>Notify Me</span>
+            </a>
+            <a href="#contact" class="btn-secondary">
+              <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+              <span>Contact Us</span>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Interactive 3D Glass Showcase Stage (Replacing Static Visuals / Countdown) -->
+        <div class="hero-visual-stage reveal-on-scroll delay-2">
+          <div class="interactive-3d-showcase" id="3d-stage">
+
+            <!-- Central Levitating Glass Platform with MDV Emblem -->
+            <div class="stage-center-platform tilt-element">
+              <img src="assets/logo-mdv.svg?v=20260716" alt="MDV Group Identity Crest" class="platform-logo-img">
+              <span class="platform-subtitle">Global Enterprise</span>
+            </div>
+
+            <!-- Orbit Card 1: Visionary Leadership -->
+            <div class="orbit-card card-top-right tilt-element">
+              <div class="orbit-icon icon-gold">
+                <i class="fa-solid fa-crown" aria-hidden="true"></i>
+              </div>
+              <div class="orbit-text">
+                <h4>Visionary Leadership</h4>
+                <span>Pioneering Global Horizons</span>
+              </div>
+            </div>
+
+            <!-- Orbit Card 2: Strategic Excellence -->
+            <div class="orbit-card card-bottom-left tilt-element">
+              <div class="orbit-icon icon-blue">
+                <i class="fa-solid fa-gem" aria-hidden="true"></i>
+              </div>
+              <div class="orbit-text">
+                <h4>Strategic Excellence</h4>
+                <span>Multi-Sector Innovation</span>
+              </div>
+            </div>
+
+            <!-- Orbit Card 3: Sustainable Growth -->
+            <div class="orbit-card card-bottom-right tilt-element">
+              <div class="orbit-icon icon-silver">
+                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+              </div>
+              <div class="orbit-text">
+                <h4>Future Architectures</h4>
+                <span>Next-Gen Operations</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About MDV Section -->
+      <section class="about-section" id="about" aria-labelledby="about-title">
+
+        <div class="section-header reveal-on-scroll">
+          <span class="section-badge"><i class="fa-solid fa-building" aria-hidden="true"></i> About MDV Group</span>
+          <h2 class="section-title" id="about-title">Excellence Across Global Sectors</h2>
+          <p class="section-desc">Building Businesses. Creating Industries. Shaping Tomorrow.</p>
+        </div>
+
+        <!-- Main Premium Glassmorphism About Card -->
+        <div class="about-main-card tilt-element reveal-on-scroll delay-1">
+          <h3 class="about-heading">Building the Future Through Innovation</h3>
+          <p class="about-text">
+            MDV Group of Industries is committed to delivering excellence across multiple business sectors through
+            innovation, quality, and customer satisfaction. Our upcoming website will showcase our vision, services,
+            achievements, and future ventures. Driven by uncompromising integrity and world-class technological
+            infrastructure, we are setting new benchmarks across industrial development, international trade, and
+            strategic enterprise creation.
+          </p>
+        </div>
+
+        <!-- Core Corporate Pillars Grid -->
+        <div class="pillars-grid">
+
+          <div class="pillar-card reveal-on-scroll delay-1">
+            <div class="pillar-icon-wrap" aria-hidden="true">
+              <i class="fa-solid fa-city"></i>
+            </div>
+            <h3 class="pillar-title">Infrastructure & Engineering</h3>
+            <p class="pillar-desc">Constructing landmark commercial developments, industrial ecosystems, and smart
+              townships utilizing advanced architectural design and sustainable building technology.</p>
+          </div>
+
+          <div class="pillar-card reveal-on-scroll delay-2">
+            <div class="pillar-icon-wrap" aria-hidden="true"
+              style="background: linear-gradient(135deg, var(--accent-gold), #B8860B);">
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+            <h3 class="pillar-title">Energy & Eco-Resources</h3>
+            <p class="pillar-desc">Pioneering renewable energy infrastructure, solar-grid solutions, and advanced
+              resource management systems to fuel clean and resilient industrial growth worldwide.</p>
+          </div>
+
+          <div class="pillar-card reveal-on-scroll delay-3">
+            <div class="pillar-icon-wrap" aria-hidden="true"
+              style="background: linear-gradient(135deg, #475569, #1E293B);">
+              <i class="fa-solid fa-ship"></i>
+            </div>
+            <h3 class="pillar-title">Global Trade Logistics</h3>
+            <p class="pillar-desc">Managing extensive international supply chain networks, delivering premium raw
+              materials and high-precision components across continents with zero latency.</p>
+          </div>
+
+          <div class="pillar-card reveal-on-scroll delay-4">
+            <div class="pillar-icon-wrap" aria-hidden="true">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h3 class="pillar-title">Digital & Automation</h3>
+            <p class="pillar-desc">Designing digital automation pipelines, smart analytics engines, and industrial
+              internet-of-things (IIoT) platforms that empower autonomous tomorrow's enterprises.</p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 3. Featured Venture Section (Manthena Vision Spotlight) -->
+      <section class="featured-section" id="featured" aria-labelledby="featured-title">
+
+        <div class="section-header reveal-on-scroll">
+          <span class="section-badge"><i class="fa-solid fa-star" aria-hidden="true"></i> Dedicated Spotlight</span>
+          <h2 class="section-title" id="featured-title">Featured Venture</h2>
+        </div>
+
+        <div class="spotlight-card tilt-element reveal-on-scroll delay-1">
+
+          <!-- Visual Artwork: Uploaded/Created Manthena Vision Logo -->
+          <div class="spotlight-visual">
+            <img src="assets/logo-manthena-vision.svg?v=20260716" alt="Manthena Vision Brand Emblem"
+              class="spotlight-logo-img">
+          </div>
+
+          <!-- Content & Official Motto -->
+          <div class="spotlight-content">
+            <span class="spotlight-badge">Strategic Innovation Venture</span>
+
+            <h3 class="spotlight-title">Manthena Vision</h3>
+
+            <div class="spotlight-motto-box" aria-label="Manthena Vision Official Motto">
+              <p class="spotlight-motto">"DON'T JUST DREAM IT. PLAN IT. LIVE IT."</p>
+            </div>
+
+            <p class="spotlight-desc">
+              <strong>Manthena Vision</strong> represents our flagship strategic planning and visionary enterprise
+              incubator. Dedicated to turning bold ideas into world-changing institutions, Manthena Vision combines
+              rigorous strategic foresight, cutting-edge technology, and relentless execution capability to shape
+              tomorrow's industrial leadership.
+            </p>
+
+            <a href="#notify" class="header-cta-btn" style="padding: 0.85rem 2rem; font-size: 1rem;">
+              <span>Explore Manthena Vision Updates</span>
+              <i class="fa-solid fa-arrow-trend-up" aria-hidden="true"></i>
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 4. Notify Me Section -->
+      <section class="notify-section" id="notify" aria-labelledby="notify-heading">
+        <div class="notify-container-card tilt-element reveal-on-scroll">
+
+          <!-- Subscription Form State -->
+          <div id="form-group">
+            <div class="notify-header">
+              <span class="section-badge" style="margin-bottom: 1rem;"><i class="fa-solid fa-paper-plane"
+                  aria-hidden="true"></i> VIP Access</span>
+              <h2 class="notify-title" id="notify-heading">Be the First to Experience Our Launch</h2>
+              <p class="notify-subtitle">
+                Subscribe with your corporate email address to receive exclusive preview invitations, investor
+                prospectus briefs, and the official notification upon go-live.
+              </p>
+            </div>
+
+            <form class="notify-form" id="notify-form" novalidate>
+              <div class="form-input-group">
+                <input type="email" class="email-input" id="email-input"
+                  placeholder="Enter your corporate email address (e.g. executive@company.com)" required
+                  aria-label="Corporate Email Address">
+                <button type="submit" class="notify-submit-btn">
+                  <span>Notify Me</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+              </div>
+              <div class="error-message" id="error-message" role="alert"></div>
+            </form>
+          </div>
+
+          <!-- Animated Success Card State (Hidden initially) -->
+          <div class="success-card" id="success-card" role="status">
+            <div class="success-icon" aria-hidden="true">
+              <i class="fa-solid fa-check"></i>
+            </div>
+            <h3 class="success-title">Subscription Confirmed</h3>
+            <p class="success-text">
+              Thank you for connecting with MDV Group of Industries! We have securely registered <strong
+                id="success-email-display" style="color: var(--accent-blue);"></strong>. You will be among the first to
+              experience our official global launch.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 5. Contact Section & Social Media -->
+      <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+
+        <div class="section-header reveal-on-scroll">
+          <span class="section-badge"><i class="fa-solid fa-headset" aria-hidden="true"></i> Global
+            Communications</span>
+          <h2 class="section-title" id="contact-heading">Get in Touch with Our Executive Office</h2>
+          <p class="section-desc">Connect with our headquarters or follow our verified corporate updates worldwide.</p>
+        </div>
+
+        <!-- Glassmorphism Contact Info Cards -->
+        <div class="contact-cards-grid">
+
+          <!-- Email Card -->
+          <div class="contact-info-card tilt-element reveal-on-scroll delay-1">
+            <div class="contact-icon-circle" aria-hidden="true">
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <h3 class="contact-label">Corporate Email</h3>
+            <a href="mailto:info@mdvgroup.com" class="contact-value">info@mdvgroup.com</a>
+            <span class="copy-badge">Click to Copy</span>
+          </div>
+
+          <!-- Phone Card -->
+          <div class="contact-info-card tilt-element reveal-on-scroll delay-2">
+            <div class="contact-icon-circle" aria-hidden="true">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            <h3 class="contact-label">Phone Inquiry</h3>
+            <a href="tel:+919515240944" class="contact-value">+91 9515240944</a>
+            <span class="copy-badge">Click to Copy</span>
+          </div>
+
+          <!-- Address Card -->
+          <div class="contact-info-card tilt-element reveal-on-scroll delay-3">
+            <div class="contact-icon-circle" aria-hidden="true">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <h3 class="contact-label">Office Address</h3>
+            <span class="contact-value">MDV Global Headquarters, 100 Corporate Plaza, Suite 4000, Hyderabad, TG
+              500081</span>
+            <span class="copy-badge">Click to Copy</span>
+          </div>
+
+        </div>
+
+        <!-- Social Media Row -->
+        <div class="social-spotlight-wrap tilt-element reveal-on-scroll delay-1">
+          <h3 class="social-title">Follow Our Corporate Network</h3>
+          <p class="social-subtitle">Stay engaged across our official digital and media channels.</p>
+
+          <div class="social-icons-row" aria-label="Social Media Links">
+            <a href="#social-linkedin" class="social-circle-btn" data-tooltip="LinkedIn" aria-label="LinkedIn Profile">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a href="#social-facebook" class="social-circle-btn" data-tooltip="Facebook" aria-label="Facebook Page">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.instagram.com/manthena_vision/" class="social-circle-btn" data-tooltip="Instagram"
+              aria-label="Instagram Page">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="#social-twitter" class="social-circle-btn" data-tooltip="X (Twitter)"
+              aria-label="X Twitter Handle">
+              <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+            </a>
+            <a href="#social-youtube" class="social-circle-btn" data-tooltip="YouTube" aria-label="YouTube Channel">
+              <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- --- Footer --- -->
+    <footer class="site-footer">
+      <div class="footer-content">
+        <!-- Mini Footer Signature Logo -->
+        <a href="#hero" aria-label="Scroll to top">
+          <img src="assets/logo-mdv.svg?v=20260716" alt="MDV Group Mini Emblem" class="footer-logo-img">
+        </a>
+
+        <!-- Copyright Notice -->
+        <p class="footer-copyright">&copy; 2026 MDV Group of Industries. All Rights Reserved.</p>
+
+        <!-- Cache Refresh & Update Button -->
+        <div class="footer-utilities">
+          <button type="button" class="cache-refresh-btn" aria-label="Reload site cache to view latest changes">
+            <i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>
+            <span>Reload Latest Version</span>
+          </button>
+        </div>
+
+        <!-- Prominently Displayed Company Motto -->
+        <div class="footer-motto-box" aria-label="Company Motto">
+          <span class="footer-motto">"DON'T JUST DREAM IT. PLAN IT. LIVE IT."</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Scroll back to top of the page">
+      <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+  </div>
+
+  <!-- Supabase Client SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <!-- Custom Logic Script (with version cache-buster) -->
+  <script src="js/script.js?v=20260716"></script>
+</body>
+
+</html>
